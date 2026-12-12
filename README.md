@@ -20,6 +20,10 @@ Full step-by-step flow, with inputs and outputs: [PROCESS_FLOW.md](PROCESS_FLOW.
 8. **Cite only approved sources** → `reference/02-approved-sources.md`
 9. **Write the report** → `reference/07-output-template.md` (see the examples in `reference/08-sample-comparisons.md`)
 
+## At the Sri Sri Tattva booth
+
+[SST_BOOTH_GUIDE.md](SST_BOOTH_GUIDE.md): a short, warm "5 Whys" discovery conversation that finds the real reason behind what a visitor wants, reflects it back, and points to Product Details, Conversation Assist, or the comparison above.
+
 ## Topic files (one topic per file)
 
 | File | Topic |
