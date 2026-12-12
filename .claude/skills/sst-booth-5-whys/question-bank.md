@@ -1,6 +1,6 @@
 # SST Booth: 5 Whys Question Bank
 
-Companion to [SKILL.md](SKILL.md). Use these wordings, rotate them, and always acknowledge the
+Companion to [SKILL.md](SKILL.md). Use these wordings, rotate them, and always loop back (repeat and check) the
 visitor's last answer before asking the next one.
 
 ---
@@ -15,11 +15,11 @@ visitor's last answer before asking the next one.
 | **Why 4** · importance | Why it matters to them | "What makes that important to you?" · "Who else does this affect at home?" |
 | **Why 5** · picture of success | The root, in their words | "If this were sorted, what would be different?" · "What would make you feel good about what you choose?" |
 
-**Bridges** (to acknowledge before the next rung): "Got it." · "That makes sense." · "Thanks for
+**Bridges** (to loop back before the next rung): "Got it." · "That makes sense." · "Thanks for
 sharing that." · "So [their words]…" · "Interesting, tell me more."
 
 **Don't ask:** "Why don't you just…?" (sounds like blame) · "Don't you think…?" (leading) ·
-anything about a diagnosis or a medicine (see SKILL.md §5).
+anything about a diagnosis or a medicine (see SKILL.md §6).
 
 ---
 
@@ -66,7 +66,7 @@ Why 1 → "I'm always tired by 3 pm"
 Why 2 → "work's been stressful, I'm sleeping badly"
 Why 3 → "I don't want to rely on coffee"
 ROOT  → feel steady through the day without stimulants
-Match → Stop and check first: "Are you taking any medicines?" If yes, or pregnant, or for a child → doctor/pharmacist first (SKILL.md §5). Otherwise show the options and their full Supplement Facts labels. No "boosts immunity / cures fatigue" claims.
+Match → Stop and check first: "Are you taking any medicines?" If yes, or pregnant, or for a child → doctor/pharmacist first (SKILL.md §6). Otherwise show the options and their full Supplement Facts labels. No "boosts immunity / cures fatigue" claims.
 ```
 
 ### Gifting
@@ -109,7 +109,7 @@ Going past the root turns into prying. Reflect back instead.
 │                                                              │
 │  1. OPEN      "Hi! What caught your eye?"                    │
 │  2. WANT      Let them say it in their own words             │
-│  3. LADDER    Acknowledge → ask ONE softer "why"             │
+│  3. LADDER    Loop back → ask ONE softer "why"               │
 │               - What's not working now?                      │
 │               - What's that been like?                       │
 │               - What have you tried?                         │

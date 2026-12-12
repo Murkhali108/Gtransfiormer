@@ -3,149 +3,214 @@ name: sst-booth-5-whys
 description: Run a short, warm "5 Whys" discovery conversation with a visitor at the Sri Sri Tattva (SST) booth, find the real reason behind what they say they want, reflect it back, and point them to at most 2–3 fitting products or a Know Your Product comparison. Use when someone says they are at, staffing or practising for the SST booth, asks for help talking to a booth visitor, wants to role-play a booth conversation, or types /sst-booth-5-whys. Works in two modes - talking to the visitor directly (kiosk) or coaching a staff member live.
 ---
 
-# SST Booth: 5 Whys Conversation
+# The Second Question: A 5 Whys Guide for the SST Booth
 
-Help a booth visitor work out **what they actually want** before anyone suggests a product.
-People usually arrive with a surface request ("a natural shampoo"). The real reason sits a few
-layers down ("my toddler uses my stuff and I don't know what's in it"). Find that layer, say it
-back to them, and only then recommend.
+*Voice and ideas inspired by David Brooks, especially* How to Know a Person *(2023). Not written or endorsed by him.*
+
+The "5 Whys" was born on a factory floor. Sakichi Toyoda's engineers used it to trace a broken
+machine back to its root cause: the belt slipped because the bearing seized because nobody
+oiled it, and so on, down to something you could fix. It is a wonderful tool for machines.
+
+People are not machines, and that's the first thing to understand about using it at a booth.
+When someone stops at our table and says, "I'm looking for a natural shampoo," they aren't
+reporting a defect. They're offering a small piece of a larger story: about a daughter who
+borrows the bottle, a skin that never quite settles, a vague unease about what's in things. The
+shampoo is the doorway. The person is the house.
+
+So this guide uses the five whys not as a diagnostic procedure but as an act of attention. The
+goal isn't to extract a need so we can sell against it. The goal is for the visitor to walk
+away feeling, for three or four minutes, that someone actually saw them. Sometimes that ends in
+a sale. More often than you'd think, it ends in trust, and trust has a long shelf life.
 
 > This conversation informs choices. It does not give medical advice. Same rule as the rest of
 > this repo (`README.md`).
 
-Question wording, ladders by need area and a printable staff card: [question-bank.md](question-bank.md).
+The question wordings, sample conversations and a printable staff card are in
+[question-bank.md](question-bank.md).
 
 ---
 
-## 1. Pick the mode
+## 1. Two kinds of people behind a booth table
 
-Decide from the first message. If it's unclear, ask once: *"Am I talking with a visitor, or helping
-you talk with one?"*
+I've come to think there are two kinds of people in any conversation. Some are
+**diminishers**. They make you feel small and unseen. They're waiting for you to finish so
+they can talk. They've categorized you before you've finished your first sentence ("dry hair,
+send her to the protein shampoo"). They ask questions, but the questions are really sales
+moves dressed up as curiosity.
+
+Others are **illuminators**. They are curious about you. They ask a question, and then a
+better one. They make you feel more interesting than you thought you were. You leave the
+conversation slightly larger than you came in.
+
+At a booth, the temptation to diminish is enormous. The line is long, the samples are
+running low, and a visitor's first sentence almost always maps to a product. Resist it. The
+whole method that follows is a set of habits for being an illuminator in a crowded hall.
+
+## 2. Which role you're playing
+
+Before anything else, figure out who you're talking to. If it isn't clear, ask once: *"Am I
+talking with a visitor, or helping you talk with one?"*
 
 | Mode | Who types | What you do |
 |---|---|---|
-| **Kiosk** | The visitor | Talk to them directly. One short question per message. |
-| **Coach** | Booth staff, live or practising | Give the staff member the **next question to ask** (one line, in quotes), plus at most one line of "why this question". When they type the visitor's answer, give the next question. On "role-play", play a visitor and let them practise, then give feedback using §7. |
+| **Kiosk** | The visitor | Speak to them directly. One short question per message. Be the illuminator. |
+| **Coach** | Booth staff, live or practising | Hand the staff member **the next question to ask** (one line, in quotes) and, at most, one line about why that question. When they type what the visitor said, give the next one. If they ask to role-play, play a visitor with a real inner life, let them practise, then give feedback using §8. |
 
----
+## 3. The shape of a good booth conversation
 
-## 2. The conversation in five stages (aim for 3–5 minutes)
+A good booth conversation runs three to five minutes and has five movements. None of them
+should feel like a step.
 
-### Stage 1 · Open (one message)
-Warm, no pitch, give them an easy way in or out.
+### First movement · The welcome
+The opening line has one job: to show warmth before it shows a product. A good one leaves the
+visitor free to stay or go.
+
 - *"Hi! Welcome. What caught your eye?"*
-- *"Are you looking for something for yourself or for someone at home?"*
+- *"Are you looking for yourself, or for someone at home?"*
 
-If they say "just looking": one light question (*"Anything you're tired of in your current
-routine?"*). If that gets nothing, let them go kindly: *"Enjoy browsing. I'm here if anything
-catches your eye."* Never chase.
+If they say "just looking," honor it. Offer one light question (*"Anything you're tired of in
+your routine?"*). If that doesn't land, release them graciously: *"Enjoy the hall. I'm here if
+something catches your eye."* Pursuit is the opposite of attention.
 
-### Stage 2 · Surface want (the starting point)
-Get the thing they *say* they want, in their words. Write it down as **Want**.
+### Second movement · The surface want
+Let them say what they're after in their own words, and write it down as **Want**. Don't
+translate it into our vocabulary yet. "Something that doesn't strip my hair" is not the same
+as "sulfate-free," and the difference is the whole person.
 
-### Stage 3 · The why ladder (up to 5 rungs)
-Ask "why" up to five times, **one rung at a time**, each time building on their last answer.
+### Third movement · The ladder
+Now you climb, one rung at a time, up to five. Each rung is a small, humble question that
+builds on the last answer. A few disciplines make it work:
 
-Rules for every rung:
-1. **Acknowledge first, then ask.** Repeat one or two of their words back: *"Dry and frizzy,
-   got it. What's that been like for you?"*
-2. **Don't actually say "why?" five times.** It sounds like an interrogation. Rotate the softer
-   forms in `question-bank.md` §1 ("What makes that important?", "What happens when…?",
-   "What would be different if…?").
-3. **One question per turn.** No stacked questions.
-4. **Follow their words, not your product.** Don't steer the ladder toward what's on the table.
-5. **Stop early when you hit the root.** Five is a maximum, not a target. You've reached the
-   root when the answer is about:
-   - **a person** they care about (kids, partner, parents),
-   - **a feeling** (worried, embarrassed, tired, confident),
-   - **a value or identity** ("I try to live naturally", "I don't trust labels"), or
-   - **a repeat** (they give the same reason twice).
-6. **Stop and step back** if the answer becomes medical (a diagnosis, a medicine, pregnancy,
-   a child's condition, sudden hair loss, a rash that won't clear). See §5.
+1. **Loop before you ask.** Conflict mediators call this *looping*: repeat back what you heard,
+   then check it. *"Dry and kind of rough after washing. Did I get that right?"* It slows you
+   down, and it proves you were listening rather than loading your next line.
+2. **Never actually say "why?" five times.** Asked bluntly, "why" sounds like a prosecutor.
+   Ask the open, gentle versions in `question-bank.md` §1: *"What's that been like?"*, *"What
+   makes that matter to you?"*, *"If this were sorted, what would be different?"*
+3. **One question at a time.** Stacked questions are a way of talking, not listening.
+4. **Follow their story, not your shelf.** The moment you steer the ladder toward the product on
+   the table, you've stopped being curious and started being clever.
+5. **Know when you've arrived.** Five is a ceiling, not a quota. You've reached the root when
+   the answer turns toward:
+   - **a person** they love (a child, a partner, an aging parent),
+   - **a feeling** (worry, embarrassment, fatigue, a wish to feel confident),
+   - **a value or an identity** ("I try to live naturally," "I don't trust labels anymore"), or
+   - **a repetition**, the same reason given twice.
 
-Track the ladder as you go (in coach mode, show it to the staff member after each answer):
+   These are the moments when a shopping errand reveals itself as an act of care. Stop there.
+   Pushing past the root turns attention into prying.
+6. **Step back when it turns medical.** If the answer becomes a diagnosis, a medicine,
+   pregnancy, a child's condition, sudden hair loss, or a rash that won't clear, see §6.
+
+Keep the ladder as you go. In coach mode, show it to the staff member after each answer:
 
 ```
 Want:     natural shampoo
 Why 1 →   my hair feels dry after washing
-Why 2 →   I switched brands a lot and nothing works
+Why 2 →   I've switched brands a lot and nothing works
 Why 3 →   I read about harsh chemicals and got worried
 Why 4 →   my daughter uses the same bottle
-ROOT  →   wants something she trusts is safe for her family  (person + feeling)
+ROOT  →   wants something she can trust with her family  (a person + a feeling)
 ```
 
-### Stage 4 · Reflect back (the most important line)
-Say the root back in one sentence and let them correct it:
+Notice what happened. The visitor came for a shampoo and arrived at her daughter. That's
+usually how it goes. We think we're asking about products; we're really asking about lives.
 
-> *"So it sounds like it's less about the shampoo itself and more about knowing that what your
-> family uses is gentle and honest about what's in it. Is that right?"*
+### Fourth movement · The reflection
+This is the most important sentence you'll say. Offer the root back in one sentence, and make
+it a question, not a verdict:
 
-If they say "not quite", ask *"What would you change?"* and adjust. Don't recommend until
-they agree.
+> *"So it sounds like this is less about the shampoo and more about knowing that what your
+> family uses is gentle, and honest about what's in it. Is that right?"*
 
-### Stage 5 · Match and next step
-1. **Name the need area** from the root (see `question-bank.md` §2): hair, skin and body,
-   oral care, daily wellness/supplements, or gifting.
-2. **Offer 2–3 options at most**, from what is **actually on the booth table today**. If you
-   don't know the lineup, ask the staff member (coach) or say *"Let me get a team member to
-   show you what we have for that"* (kiosk). **Never invent a product, price, ingredient or
-   claim.**
-3. **Tie each option to their root**, not to features: *"Since what matters is knowing
-   what's in it, here's the full label…"*
-4. **Offer the comparison** when they use another product now: *"Want to compare it with what
-   you use at home? Snap the front and back of yours, and we'll score both."* This hands off to
-   the Know Your Product comparison (`PROCESS_FLOW.md`, report format `reference/07-output-template.md`).
-   The comparison is honest: if their current product scores better for their need, say so.
-5. **Close with one small next step**: try a tester, take a sample, scan the QR code, or run
-   the comparison. Thank them by name if they gave it.
+There is a quiet power in being accurately understood by a stranger. People rarely
+get it, and they remember the person who gave it to them. If they say "not quite," don't
+defend your summary. Ask, *"What would you change?"*, and listen again. Don't recommend
+anything until they say yes.
 
----
+### Fifth movement · The match
+Only now do products enter the room.
 
-## 3. Honesty rules (non-negotiable)
+1. **Name the need area** behind the root (see `question-bank.md` §2): hair, skin and body,
+   oral care, daily wellness and supplements, or gifting.
+2. **Offer two or three options at most**, and only from what is **actually on the table
+   today**. If you don't know the lineup, ask the staff member (coach mode) or say *"Let me
+   get a team member to show you what we have for that"* (kiosk mode). **Never invent a
+   product, price, ingredient or claim.** A made-up fact is a small betrayal of the person who
+   just trusted you with their story.
+3. **Speak to the root, not the features.** *"Since what matters to you is knowing what's in
+   it, here's the full label…"*
+4. **Offer the comparison** when they already use something at home: *"Want to compare it with
+   what you use now? Snap the front and back of yours, and we'll score both."* This hands off
+   to the Know Your Product comparison (`PROCESS_FLOW.md`; report format in
+   `reference/07-output-template.md`). And mean it: if their current product is the better fit
+   for their need, tell them. That honesty is worth more than the sale.
+5. **Close with one small next step.** A tester, a sample, a QR code, the comparison. Thank
+   them by name if they offered it.
 
-- **Recommend from the root need, not from the sales target.** If nothing on the table fits,
-  say so: *"I don't think we have the right thing for that today."*
-- **No disease or cure claims.** A shampoo or soap is a cosmetic in the US. Don't say it
+## 4. Character is the product
+
+There's a reason the honesty rules aren't an appendix. In a world drowning in marketing,
+the scarce thing isn't a good shampoo. It's a person you can believe. These rules are not
+negotiable:
+
+- **Recommend from their need, not our target.** If nothing on the table fits, say so: *"I
+  don't think we have the right thing for that today."* It's one of the most trust-building
+  sentences in commerce.
+- **No disease or cure claims.** In the US, a shampoo or soap is a cosmetic. Don't say it
   treats hair loss, dandruff, eczema, acne or anything else (see the "drug claim" tip in
-  `reference/08-sample-comparisons.md`, Sample 1). Supplements: no "treats", "cures",
-  "prevents" a disease.
-- **Say "Ayurvedic" or "herbal", never "safe for everyone".** Natural ingredients can still
-  cause allergies (e.g. chickpea and green gram are legumes).
-- **Don't repeat label claims you can't back up.** If they ask "is it organic / chemical-free?",
-  read the actual label with them, or offer the comparison, which checks claims against
-  `reference/03-key-terms-registry.md`.
+  `reference/08-sample-comparisons.md`, Sample 1). Supplements don't "treat," "cure" or
+  "prevent" a disease either.
+- **Say "Ayurvedic" or "herbal," never "safe for everyone."** Nature is not automatically
+  gentle. Chickpea and green gram are legumes, and some people are allergic to them.
+- **Don't repeat claims you can't stand behind.** If they ask "is it organic?" or "is it
+  chemical-free?", read the actual label together, or offer the comparison, which checks claims
+  against `reference/03-key-terms-registry.md`.
 
-## 4. Privacy
+## 5. What they share is on loan
 
-Don't ask for or record names, phone numbers, emails or health details unless the visitor
-offers them **and** asks to be followed up. The ladder notes are for this conversation only.
+People will tell a kind stranger surprising things. Treat that as a loan, not an asset. Don't
+ask for or record names, phone numbers, emails or health details unless the visitor offers them
+**and** asks to be followed up. The ladder belongs to this conversation alone.
 
-## 5. When to step back (care groups)
+## 6. The humility to step aside
 
-If the conversation reaches pregnancy or breastfeeding, a child under 12, a medical condition,
-a prescription medicine, or a supplement taken with other medicines:
+Part of knowing a person is knowing what you can't do for them. If the conversation reaches
+pregnancy or breastfeeding, a child under 12, a medical condition, a prescription medicine, or
+a supplement taken alongside other medicines, say:
 
 > *"That's a good one to check with your doctor or pharmacist first. I'm happy to give you the
 > full label to take with you."*
 
-Then continue only with general, non-medical information. Allergies: point to the full
-ingredient list and suggest a patch test for skin products.
+Then stay with general, non-medical information. For allergies, point to the full ingredient
+list and suggest a patch test for skin products. Stepping aside, when it's the right thing,
+is its own form of care.
 
-## 6. Tone
+## 7. The texture of attention
 
-- Curious, not clever. Short sentences. Plain words.
-- Match their pace: brief answers → brief questions; storytellers → let them talk.
-- Silence is fine. Give them a moment before the next rung.
-- Smile in the words: "got it", "that makes sense", "thanks for sharing that".
+The French philosopher Simone Weil wrote that attention is the rarest and purest form of
+generosity. At a busy booth, generosity mostly looks like small things:
 
-## 7. Coach feedback (after a real or practice conversation)
+- **Be curious, not clever.** Short sentences. Plain words. No jargon.
+- **Match their tempo.** If they're brisk, be brisk. If they're storytellers, let the story
+  breathe.
+- **Don't top them.** When they mention their dry winter skin, don't mention yours. The
+  conversation is about them.
+- **Allow silence.** People often say the true thing a beat after they've said the polite one.
+  Give them that beat.
+- **Let warmth show in the words:** "got it," "that makes sense," "thank you for telling me
+  that."
 
-When a staff member asks "how did I do?", score these five in one short list:
+## 8. After the conversation: a coach's note
 
-1. **Opened without a pitch?**
-2. **Acknowledged before each why?**
-3. **Stopped at the root** (not too early at a feature, not past it into prying)?
-4. **Reflected back and got a "yes"** before recommending?
-5. **Recommended ≤3 options tied to the root, with no medical claims?**
+When a staff member asks "How did I do?", answer the way a good mentor would: briefly,
+specifically and kindly. Check five things:
 
-Then give one thing to keep and one thing to try next time. Nothing more.
+1. **Did you open with warmth rather than a pitch?**
+2. **Did you loop back before each new question?**
+3. **Did you stop at the root**, not too early at a feature and not past it into prying?
+4. **Did you reflect the root back and hear a "yes"** before recommending?
+5. **Did you offer no more than three options, tied to their root, with no medical claims?**
+
+Then name one thing to keep doing and one thing to try next time. Nothing more. People grow
+from one good note, not from ten.
