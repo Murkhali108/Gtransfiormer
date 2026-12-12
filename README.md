@@ -41,3 +41,13 @@ Full step-by-step flow, with inputs and outputs: [PROCESS_FLOW.md](PROCESS_FLOW.
 
 ## Source document
 Derived from *1. Problem Statement* (project brief). A tracked copy, including later changes, is in [PROBLEM_STATEMENT.md](PROBLEM_STATEMENT.md).
+
+## Heart to Heart skill (husband and wife)
+
+A separate skill, kept here for now: [`.claude/skills/heart-to-heart`](.claude/skills/heart-to-heart/SKILL.md)
+applies the IKIC booth method (the "5 Whys" as an act of attention) to conversations between a
+husband and wife. It finds the need beneath a complaint, has each spouse reflect the other's root
+back, and ends with no more than three small requests. Start it with `/heart-to-heart`. Modes:
+solo preparation, both partners together, and role-play practice. It is not couples therapy and
+steps aside where there is fear, abuse or a crisis. An uploadable package is in
+[`dist/heart-to-heart.skill`](dist/heart-to-heart.skill).
