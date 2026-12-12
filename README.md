@@ -33,10 +33,15 @@ Full step-by-step flow, with inputs and outputs: [PROCESS_FLOW.md](PROCESS_FLOW.
 | [07-output-template.md](reference/07-output-template.md) | The fixed comparison report format |
 | [08-sample-comparisons.md](reference/08-sample-comparisons.md) | Three worked examples (fictional products) |
 
+## Booth conversation skill
+
+[`.claude/skills/sst-booth-5-whys`](.claude/skills/sst-booth-5-whys/SKILL.md) guides a short "5 Whys" conversation with visitors at the Sri Sri Tattva booth. It finds the real reason behind what they ask for, reflects it back, and then suggests 2–3 products or offers a Know Your Product comparison with what they use at home. It works in two modes: as a kiosk that talks to visitors directly, or as a coach that gives staff the next question to ask. It also has a role-play practice mode. The question bank and a printable staff card are in [`question-bank.md`](.claude/skills/sst-booth-5-whys/question-bank.md).
+
 ## Open decisions for the project owner
 
 - **Approve or reject the proposed extra sources** in `02` §5 (EU Commission/SCCS, CDSCO, AYUSH, FTC, OEHHA). The core list leaves personal care in India thin. Ratings marked † depend on them.
 - **Confirm the Quality ROI formula reading** in `01` §6 (WI ÷ price per 100 mL or g × 100).
+- **Booth lineup:** the booth skill recommends only from what's on the table that day. Consider adding the US booth product list to the skill so it can name products itself.
 - **Process Flow:** drafted in [PROCESS_FLOW.md](PROCESS_FLOW.md). Review it against any diagram in the shared Drive folder.
 
 ## Source document
